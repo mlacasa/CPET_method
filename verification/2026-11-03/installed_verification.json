@@ -1,0 +1,9 @@
+{
+  "python": "3.14.6",
+  "numpy": "2.5.4",
+  "pandas": "3.1.0",
+  "matplotlib": "3.11.2",
+  "package": "0.3.0",
+  "import_location": "isolated environment site-packages",
+  "unequal_example_zip_files": 19
+}

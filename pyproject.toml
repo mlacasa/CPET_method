@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cpet-functional-skeleton"
-version = "0.2.1"
+version = "0.3.0"
 description = "Protocol-aware phase-specific functional representation of breath-by-breath CPET records"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -20,6 +20,7 @@ dependencies = [
 
 [project.optional-dependencies]
 tutorial = ["matplotlib>=3.7"]
+analysis = ["numpy>=2.0"]
 
 [project.urls]
 Repository = "https://github.com/mlacasa/CPET_method"

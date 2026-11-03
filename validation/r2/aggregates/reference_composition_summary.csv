@@ -1,0 +1,5 @@
+phase,method,n,fixed_n,region_count_changed,any_classification_change,median_disagreement_fraction,max_disagreement_fraction,median_boundary_shift,n_boundary_evaluable,max_boundary_shift
+ramp,Direct-linear,30,25,12,23,0.0319880485836,0.293698389162,1.36610756406,20,20.8660465008
+ramp,JMBE,30,25,11,21,0.0200391343036,0.230496842804,0.876860421367,21,16.8626746775
+recovery,Direct-linear,29,28,4,17,0.00223808513835,0.111298028794,0.30786130872,17,4.11106410233
+recovery,JMBE,29,24,4,18,0.00818755365847,0.252922494415,0.76774760795,18,22.2474298026

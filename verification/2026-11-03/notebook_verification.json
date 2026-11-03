@@ -1,0 +1,7 @@
+{
+  "executed_code_cells": 7,
+  "errors": 0,
+  "csv_parity": "all CSV files match standalone example",
+  "runtime": "local isolated kernel; actual Colab execution not tested",
+  "package_source": "local candidate before tag publication"
+}

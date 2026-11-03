@@ -75,3 +75,23 @@ case has zero joint support and unavailable RMS while retaining its partner's
 recovery. These synthetic values are illustrative, not physiological validation.
 
 Neither example reproduces the [historical reconstruction experiment](../validation/README.md).
+
+## Regional paired and reference example (0.3.0)
+
+Run `python examples/regional_comparison.py --output-dir regional_output`.
+All records are invented: the pair has ramps of 360 and 540 seconds, and the
+reference comparison uses 30 synthetic records and a separate individual.
+The reference requires 24 contributors. Deliberate positive and negative bumps
+illustrate signed regional differences in both ramp and recovery.
+
+`paired.pdf/png` and `reference.pdf/png` each contain four panels: trajectories
+above, second-minus-first differences and retained regions below. `curves.csv`
+contains the plotted values, joint availability, reference counts and IQR;
+`regions.csv` contains signed boundaries, extent, mean difference, area and
+censoring flags; `summary.json` records settings and support.
+
+The paired example always uses CPET2 minus CPET1; the reference example uses
+individual minus reference. The grey band is the analytical tolerance, not a
+confidence interval. Parameters illustrate the manuscript convention, not a
+clinical decision rule. These figures are teaching examples and do not reproduce
+the manuscript's individual clinical illustrations.

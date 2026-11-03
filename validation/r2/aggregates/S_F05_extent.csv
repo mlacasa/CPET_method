@@ -1,0 +1,7 @@
+Phase,Condition,Support (%),Recovered true (%),Available missed (%),Unavailable true (%),False / domain (%)
+ramp,localized noise,77.57,97.94,2.06,0.00,1.31
+ramp,brief feature,77.45,98.94,1.06,0.00,1.77
+ramp,internal gap,77.47,95.36,4.64,0.00,1.15
+recovery,localized noise,95.77,98.67,1.33,0.00,2.68
+recovery,brief feature,95.86,99.68,0.32,0.00,4.34
+recovery,internal gap,95.32,88.52,11.48,0.00,2.02

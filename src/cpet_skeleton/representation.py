@@ -256,9 +256,18 @@ def transform_record(
 
     workload_envelope = np.maximum.accumulate(ramp_frame[workload_col].to_numpy(float))
     ramp_coordinate = 100.0 * workload_envelope / markers.peak_workload_w
+    # Preserve exact native endpoints before floating-point coordinate arithmetic.
+    # Do not widen the domain: genuinely outside native values must stay outside.
+    for bound in (ramp_grid[0], ramp_grid[-1]):
+        native_bound = markers.peak_workload_w * (bound / 100.0)
+        ramp_coordinate[workload_envelope == native_bound] = bound
     recovery_coordinate = (
         np.empty(0) if anchor is None else recovery_frame[time_col].to_numpy(float) - anchor
     )
+    if anchor is not None:
+        native_time = recovery_frame[time_col].to_numpy(float)
+        for bound in (recovery_grid[0], recovery_grid[-1]):
+            recovery_coordinate[native_time == anchor + bound] = bound
 
     ramp: dict[str, SupportedTrajectory] = {}
     recovery: dict[str, SupportedTrajectory] = {}

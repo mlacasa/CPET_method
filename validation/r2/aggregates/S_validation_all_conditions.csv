@@ -1,0 +1,25 @@
+Phase,Condition,Support (%),Recovered true (%),False / domain (%),Boundary MAE,Mean-difference MAE (mL/min),Evaluable boundary / magnitude datasets
+ramp,null noise,77.57,NA,0.06,NA,NA,0 / 0
+ramp,localized clean,77.47,99.61,0.63,0.36,5.09,625 / 625
+ramp,localized noise,77.57,97.94,1.31,0.88,9.10,625 / 625
+ramp,sustained noise,77.39,77.39,0.00,NA,3.40,0 / 625
+ramp,sign reversal,77.48,90.54,1.90,0.85,8.99,625 / 625
+ramp,brief feature,77.45,98.94,1.77,0.91,32.39,624 / 624
+ramp,internal gap,77.47,95.36,1.15,0.99,76.14,620 / 620
+ramp,high noise,77.56,91.94,7.35,1.90,18.15,625 / 625
+ramp,valid high values,77.41,99.13,1.33,0.86,17.29,625 / 625
+ramp,negative artifacts,77.32,97.76,1.42,0.96,8.96,625 / 625
+ramp,positive artifacts,77.41,86.17,12.68,1.84,38.63,625 / 625
+recovery,null noise,95.99,NA,0.40,NA,NA,0 / 0
+recovery,localized clean,96.23,100.00,1.59,1.45,14.63,625 / 625
+recovery,localized noise,95.77,98.67,2.68,2.42,16.72,625 / 625
+recovery,sustained noise,95.28,95.28,0.00,NA,5.12,0 / 625
+recovery,sign reversal,95.92,95.48,4.25,2.30,23.66,625 / 625
+recovery,brief feature,95.86,99.68,4.34,3.67,66.82,624 / 624
+recovery,internal gap,95.32,88.52,2.02,3.25,101.92,597 / 597
+recovery,high noise,95.37,92.22,21.03,5.46,25.93,625 / 625
+recovery,valid high values,95.15,98.59,2.98,2.70,38.48,625 / 625
+recovery,negative artifacts,95.38,98.65,2.78,2.41,16.45,625 / 625
+recovery,positive artifacts,95.24,89.57,26.89,3.68,51.35,625 / 625
+recovery,anchor event mismatch,95.69,NA,9.97,NA,NA,0 / 0
+recovery,recovery tau change,95.60,82.78,3.35,22.98,8.05,623 / 625

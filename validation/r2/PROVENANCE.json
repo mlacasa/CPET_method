@@ -1,0 +1,537 @@
+{
+  "version": "0.3.0",
+  "date": "2026-11-03",
+  "files": [
+    {
+      "source_run": "reference_regions_20261025_v1",
+      "source_file": "analysis_specification.json",
+      "public_file": "design/regional_specification.json",
+      "source_sha256": "ca47605a980e4bfc41d08d10ba94bea5ddbc9406dca626aa61106953daf99e17",
+      "public_sha256": "ca47605a980e4bfc41d08d10ba94bea5ddbc9406dca626aa61106953daf99e17",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "analysis_specification.json",
+      "public_file": "design/repeatability_specification.json",
+      "source_sha256": "c0b17d2dca2ad7b6439c49950eb33cceea2bf22cbace7fa724d7de0fb0038595",
+      "public_sha256": "90c71cf216a2099724e6b1a5135d64103e0f6fb8e2a8b134cdef5905263e5b03",
+      "transformation": "Replaced internal illustrative-participant identifier; numerical design unchanged"
+    },
+    {
+      "source_run": "regional_figures_20261102_v1",
+      "source_file": "tables/S_validation_all_metrics.csv",
+      "public_file": "aggregates/S_validation_all_metrics.csv",
+      "source_sha256": "e62b1849f5d3b95eec1f9f3ce6d288f057b7770866ee7a3c95eb0fea1f1dced2",
+      "public_sha256": "e62b1849f5d3b95eec1f9f3ce6d288f057b7770866ee7a3c95eb0fea1f1dced2",
+      "transformation": "none"
+    },
+    {
+      "source_run": "regional_figures_20261102_v1",
+      "source_file": "tables/S_validation_figure_metrics.csv",
+      "public_file": "aggregates/S_validation_figure_metrics.csv",
+      "source_sha256": "aa537956e29be7660be5b8e265bc54e0b184b41b037cee852f1b40045a11b3a1",
+      "public_sha256": "aa537956e29be7660be5b8e265bc54e0b184b41b037cee852f1b40045a11b3a1",
+      "transformation": "none"
+    },
+    {
+      "source_run": "regional_figures_20261102_v1",
+      "source_file": "tables/S_CFS_cohort_summary.csv",
+      "public_file": "aggregates/S_CFS_cohort_summary.csv",
+      "source_sha256": "9ca132bbd66ed4e43f2598a93a0521b586a13938ea5e0c9333324437f4dafd55",
+      "public_sha256": "9ca132bbd66ed4e43f2598a93a0521b586a13938ea5e0c9333324437f4dafd55",
+      "transformation": "none"
+    },
+    {
+      "source_run": "regional_figures_20261102_v1",
+      "source_file": "tables/S_CFS_rule_sensitivity.csv",
+      "public_file": "aggregates/S_CFS_rule_sensitivity.csv",
+      "source_sha256": "a4fa6db48ea1985b5c545c980aac893ab1b980f74da8664269ec2254d30bd634",
+      "public_sha256": "a4fa6db48ea1985b5c545c980aac893ab1b980f74da8664269ec2254d30bd634",
+      "transformation": "none"
+    },
+    {
+      "source_run": "regional_figures_20261102_v1",
+      "source_file": "tables/S_F05_extent.csv",
+      "public_file": "aggregates/S_F05_extent.csv",
+      "source_sha256": "d2478c31ecdb0d24eef67408ac08e5a98b788444888438fc37c8c785db300857",
+      "public_sha256": "d2478c31ecdb0d24eef67408ac08e5a98b788444888438fc37c8c785db300857",
+      "transformation": "none"
+    },
+    {
+      "source_run": "regional_figures_20261102_v1",
+      "source_file": "tables/S_F05_magnitude_boundaries.csv",
+      "public_file": "aggregates/S_F05_magnitude_boundaries.csv",
+      "source_sha256": "f1f675bd497767fc3faabebfcb30c37b74da18dc2382a5f8d3bf408b2a52d2dc",
+      "public_sha256": "f1f675bd497767fc3faabebfcb30c37b74da18dc2382a5f8d3bf408b2a52d2dc",
+      "transformation": "none"
+    },
+    {
+      "source_run": "regional_figures_20261102_v1",
+      "source_file": "tables/S_validation_all_conditions.csv",
+      "public_file": "aggregates/S_validation_all_conditions.csv",
+      "source_sha256": "e8b08175bb82f853b58937702d558d5329e3bfd1ea9d6205e87041be85cbf17f",
+      "public_sha256": "e8b08175bb82f853b58937702d558d5329e3bfd1ea9d6205e87041be85cbf17f",
+      "transformation": "none"
+    },
+    {
+      "source_run": "regional_figures_20261102_v1",
+      "source_file": "data/validation_metrics.csv",
+      "public_file": "aggregates/own_support_replicates.csv",
+      "source_sha256": "3a40db7605b1ba1217beeb76443cce4ef70c936a17e7ef6b9e899340955d7767",
+      "public_sha256": "3a40db7605b1ba1217beeb76443cce4ef70c936a17e7ef6b9e899340955d7767",
+      "transformation": "none"
+    },
+    {
+      "source_run": "regional_figures_20261102_v1",
+      "source_file": "data/validation_examples.csv",
+      "public_file": "aggregates/synthetic_illustration_curves.csv",
+      "source_sha256": "dd252db884da94e238ac2f29f300722f35c25867c62df984d30a5731f86d85db",
+      "public_sha256": "dd252db884da94e238ac2f29f300722f35c25867c62df984d30a5731f86d85db",
+      "transformation": "none"
+    },
+    {
+      "source_run": "reference_regions_20261025_v1",
+      "source_file": "simulation/performance_summary.csv",
+      "public_file": "aggregates/regional_performance_summary.csv",
+      "source_sha256": "2271abf5959b4cb09c68611e5ed2d46d96bd4edb0071a45390817938a852d495",
+      "public_sha256": "2271abf5959b4cb09c68611e5ed2d46d96bd4edb0071a45390817938a852d495",
+      "transformation": "none"
+    },
+    {
+      "source_run": "reference_regions_20261025_v1",
+      "source_file": "simulation/paired_method_contrasts.csv",
+      "public_file": "aggregates/regional_paired_method_contrasts.csv",
+      "source_sha256": "6278c4ec07334dd5d250242b265cf3175a17fd994fffa22879eb62c4522c1a9a",
+      "public_sha256": "6278c4ec07334dd5d250242b265cf3175a17fd994fffa22879eb62c4522c1a9a",
+      "transformation": "none"
+    },
+    {
+      "source_run": "reference_regions_20261025_v1",
+      "source_file": "simulation/replicate_metrics.csv",
+      "public_file": "aggregates/regional_replicate_metrics.csv",
+      "source_sha256": "4939f7717a805f02720f265f6b664d7223cbfd6a5203b3f6a93efc87163ac85b",
+      "public_sha256": "4939f7717a805f02720f265f6b664d7223cbfd6a5203b3f6a93efc87163ac85b",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "tables/BIN-T01_all_conditions.csv",
+      "public_file": "aggregates/BIN-T01_all_conditions.csv",
+      "source_sha256": "e9388978b9aec1a7ac3280c9c8c9ca9e3f3fb8e2c350720d9c24ed06ab9129db",
+      "public_sha256": "e9388978b9aec1a7ac3280c9c8c9ca9e3f3fb8e2c350720d9c24ed06ab9129db",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "tables/benefit_decision.csv",
+      "public_file": "aggregates/benefit_decision.csv",
+      "source_sha256": "4f73d2ea6a9123a75c7d0296d579dbc21ba84a79fc7ab73ebd00bba17b3102f7",
+      "public_sha256": "4f73d2ea6a9123a75c7d0296d579dbc21ba84a79fc7ab73ebd00bba17b3102f7",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "tables/positive_direction_secondary.csv",
+      "public_file": "aggregates/positive_direction_secondary.csv",
+      "source_sha256": "da5c99acb391b2c4082e90fa31cdab92e973ea784b42d34d913bdaaca8abf741",
+      "public_sha256": "da5c99acb391b2c4082e90fa31cdab92e973ea784b42d34d913bdaaca8abf741",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_00_clusters.csv",
+      "public_file": "aggregates/repeatability/case_00_clusters.csv",
+      "source_sha256": "ff2d1456d52f888c89bb4a4bf0cca43abdf1b03bc9f0af9984ee4e99152cd8b6",
+      "public_sha256": "ff2d1456d52f888c89bb4a4bf0cca43abdf1b03bc9f0af9984ee4e99152cd8b6",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_01_clusters.csv",
+      "public_file": "aggregates/repeatability/case_01_clusters.csv",
+      "source_sha256": "e62888bef6d1a277e7855f89edd91b274fe8ae4d5dd29f0a0613bb8bbf4bed7a",
+      "public_sha256": "e62888bef6d1a277e7855f89edd91b274fe8ae4d5dd29f0a0613bb8bbf4bed7a",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_02_clusters.csv",
+      "public_file": "aggregates/repeatability/case_02_clusters.csv",
+      "source_sha256": "78eaed3bf09e3b3504d424eca13fc2447d4b27581f13b5c931ed4deb0005f3e6",
+      "public_sha256": "78eaed3bf09e3b3504d424eca13fc2447d4b27581f13b5c931ed4deb0005f3e6",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_03_clusters.csv",
+      "public_file": "aggregates/repeatability/case_03_clusters.csv",
+      "source_sha256": "02d5c5fdd16866ec119fd717b66b0230a371cae9b4bc003d3d335126468e8057",
+      "public_sha256": "02d5c5fdd16866ec119fd717b66b0230a371cae9b4bc003d3d335126468e8057",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_04_clusters.csv",
+      "public_file": "aggregates/repeatability/case_04_clusters.csv",
+      "source_sha256": "38e8fd82a23ebe755978344892c2c1701df0738c2192d865e730a963bbc875ee",
+      "public_sha256": "38e8fd82a23ebe755978344892c2c1701df0738c2192d865e730a963bbc875ee",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_05_clusters.csv",
+      "public_file": "aggregates/repeatability/case_05_clusters.csv",
+      "source_sha256": "2b5158a1403f16e980fcd92f79c325110a009faff4b228993b7cf99bdd592868",
+      "public_sha256": "2b5158a1403f16e980fcd92f79c325110a009faff4b228993b7cf99bdd592868",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_06_clusters.csv",
+      "public_file": "aggregates/repeatability/case_06_clusters.csv",
+      "source_sha256": "485dca6ac54157f6d0624c57b041645d8a6c0e8b19c8b141c7207fa89827eed5",
+      "public_sha256": "485dca6ac54157f6d0624c57b041645d8a6c0e8b19c8b141c7207fa89827eed5",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_07_clusters.csv",
+      "public_file": "aggregates/repeatability/case_07_clusters.csv",
+      "source_sha256": "8e0bd76bec91a2c7004df9332be63ba1bc61cd4bfd46b456446773fb09817bcc",
+      "public_sha256": "8e0bd76bec91a2c7004df9332be63ba1bc61cd4bfd46b456446773fb09817bcc",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_08_clusters.csv",
+      "public_file": "aggregates/repeatability/case_08_clusters.csv",
+      "source_sha256": "44656de1e53058e1505d8b3d4c64945d5af14077e37317675e0e124d25f996e8",
+      "public_sha256": "44656de1e53058e1505d8b3d4c64945d5af14077e37317675e0e124d25f996e8",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_09_clusters.csv",
+      "public_file": "aggregates/repeatability/case_09_clusters.csv",
+      "source_sha256": "7772079d7cdf1b93e8de0bda2354d45ea1f261b68c9dbe7b29b4b3adc5829935",
+      "public_sha256": "7772079d7cdf1b93e8de0bda2354d45ea1f261b68c9dbe7b29b4b3adc5829935",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_10_clusters.csv",
+      "public_file": "aggregates/repeatability/case_10_clusters.csv",
+      "source_sha256": "db6c69a5e7bab89cbbaf045918c092a7e5c35ff6aea2e7eab04dee16f9dd6d87",
+      "public_sha256": "db6c69a5e7bab89cbbaf045918c092a7e5c35ff6aea2e7eab04dee16f9dd6d87",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_11_clusters.csv",
+      "public_file": "aggregates/repeatability/case_11_clusters.csv",
+      "source_sha256": "5b3395dee02bc232fe7358b819007ede332ba6c68266b620dec699e28aa3f09e",
+      "public_sha256": "5b3395dee02bc232fe7358b819007ede332ba6c68266b620dec699e28aa3f09e",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_12_clusters.csv",
+      "public_file": "aggregates/repeatability/case_12_clusters.csv",
+      "source_sha256": "6256c764f874cfba506b0e27961fdafda32ecf130e45bc9c52637ed5db9f1404",
+      "public_sha256": "6256c764f874cfba506b0e27961fdafda32ecf130e45bc9c52637ed5db9f1404",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_13_clusters.csv",
+      "public_file": "aggregates/repeatability/case_13_clusters.csv",
+      "source_sha256": "3036f703d48b81d83828ab6913babedbe92328ddf5a0a9ac6c5d056e61698693",
+      "public_sha256": "3036f703d48b81d83828ab6913babedbe92328ddf5a0a9ac6c5d056e61698693",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_14_clusters.csv",
+      "public_file": "aggregates/repeatability/case_14_clusters.csv",
+      "source_sha256": "b6187b5fa03fc275767f55cc52c77dcaf485c42c06412dbe814fd779bcb4b06f",
+      "public_sha256": "b6187b5fa03fc275767f55cc52c77dcaf485c42c06412dbe814fd779bcb4b06f",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_15_clusters.csv",
+      "public_file": "aggregates/repeatability/case_15_clusters.csv",
+      "source_sha256": "6ebe0b20acf5181123e4d9794dc122bf8ba8076c4bbd12f761940c90296bf66a",
+      "public_sha256": "6ebe0b20acf5181123e4d9794dc122bf8ba8076c4bbd12f761940c90296bf66a",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_16_clusters.csv",
+      "public_file": "aggregates/repeatability/case_16_clusters.csv",
+      "source_sha256": "3005f9f2bfe5cc88e252ccdf0bdfe57a6e018d66e7d90d2950fa9800a558917c",
+      "public_sha256": "3005f9f2bfe5cc88e252ccdf0bdfe57a6e018d66e7d90d2950fa9800a558917c",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_17_clusters.csv",
+      "public_file": "aggregates/repeatability/case_17_clusters.csv",
+      "source_sha256": "8c69e94e7e0369c8343274a9b14e216915f888f4fd853079b829c908404970c8",
+      "public_sha256": "8c69e94e7e0369c8343274a9b14e216915f888f4fd853079b829c908404970c8",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_18_clusters.csv",
+      "public_file": "aggregates/repeatability/case_18_clusters.csv",
+      "source_sha256": "6a21e8c11def12a5ecf2d69fa9143050650c2ed7505ec5d1b98e788a09959271",
+      "public_sha256": "6a21e8c11def12a5ecf2d69fa9143050650c2ed7505ec5d1b98e788a09959271",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_19_clusters.csv",
+      "public_file": "aggregates/repeatability/case_19_clusters.csv",
+      "source_sha256": "bf7221b921f8d38d46e3b2c3e659d49348cc755279f3d906dbc10afab6970694",
+      "public_sha256": "bf7221b921f8d38d46e3b2c3e659d49348cc755279f3d906dbc10afab6970694",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_20_clusters.csv",
+      "public_file": "aggregates/repeatability/case_20_clusters.csv",
+      "source_sha256": "fc4bea4bd3c311f15bfae391242f632ad6dc49064587acdbd70a7c31a65cb637",
+      "public_sha256": "fc4bea4bd3c311f15bfae391242f632ad6dc49064587acdbd70a7c31a65cb637",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_21_clusters.csv",
+      "public_file": "aggregates/repeatability/case_21_clusters.csv",
+      "source_sha256": "17d1ffd2f07cb5dc58a162b29cabf48e9e17b598b38dd3c62c0548295e50af3a",
+      "public_sha256": "17d1ffd2f07cb5dc58a162b29cabf48e9e17b598b38dd3c62c0548295e50af3a",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_22_clusters.csv",
+      "public_file": "aggregates/repeatability/case_22_clusters.csv",
+      "source_sha256": "bb4e300f3fd77547e390523e76d8be120d05427021a167fe25b23efd48bb74bf",
+      "public_sha256": "bb4e300f3fd77547e390523e76d8be120d05427021a167fe25b23efd48bb74bf",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_23_clusters.csv",
+      "public_file": "aggregates/repeatability/case_23_clusters.csv",
+      "source_sha256": "77d3cde5cd1ac8ea5a71b5fd7ba771189312c333fb5563a180ea8b684105afc4",
+      "public_sha256": "77d3cde5cd1ac8ea5a71b5fd7ba771189312c333fb5563a180ea8b684105afc4",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_24_clusters.csv",
+      "public_file": "aggregates/repeatability/case_24_clusters.csv",
+      "source_sha256": "c346ee526ccc9501eb8726baf3521687756691c6f3df8bd1eea6c0d2ba08b652",
+      "public_sha256": "c346ee526ccc9501eb8726baf3521687756691c6f3df8bd1eea6c0d2ba08b652",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_25_clusters.csv",
+      "public_file": "aggregates/repeatability/case_25_clusters.csv",
+      "source_sha256": "682cdf92547ccff294641b92cb86a5c57d310f1b0b3f16d2b6f2b205073297db",
+      "public_sha256": "682cdf92547ccff294641b92cb86a5c57d310f1b0b3f16d2b6f2b205073297db",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_26_clusters.csv",
+      "public_file": "aggregates/repeatability/case_26_clusters.csv",
+      "source_sha256": "21c66b01bf7500c0686b182f493736516d18015921537270fba5544d6337ad60",
+      "public_sha256": "21c66b01bf7500c0686b182f493736516d18015921537270fba5544d6337ad60",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_27_clusters.csv",
+      "public_file": "aggregates/repeatability/case_27_clusters.csv",
+      "source_sha256": "6e7fc33436c5499303981faba7c65c12053f5cfa6222f326ca1526da65b7df78",
+      "public_sha256": "6e7fc33436c5499303981faba7c65c12053f5cfa6222f326ca1526da65b7df78",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_28_clusters.csv",
+      "public_file": "aggregates/repeatability/case_28_clusters.csv",
+      "source_sha256": "d06f0fe821b971ee93befa9318a95d2fc67560931e2b8cdf373e4da60267c9df",
+      "public_sha256": "d06f0fe821b971ee93befa9318a95d2fc67560931e2b8cdf373e4da60267c9df",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_29_clusters.csv",
+      "public_file": "aggregates/repeatability/case_29_clusters.csv",
+      "source_sha256": "041f4caebb9b54585e8b3e1479c24cb63b661af968807beacbcaf9d5dc5d114f",
+      "public_sha256": "041f4caebb9b54585e8b3e1479c24cb63b661af968807beacbcaf9d5dc5d114f",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_30_clusters.csv",
+      "public_file": "aggregates/repeatability/case_30_clusters.csv",
+      "source_sha256": "4fa9057dc0156cb47018474144891b01c5ccb365a9f0cd31b0301af9d001476c",
+      "public_sha256": "4fa9057dc0156cb47018474144891b01c5ccb365a9f0cd31b0301af9d001476c",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_31_clusters.csv",
+      "public_file": "aggregates/repeatability/case_31_clusters.csv",
+      "source_sha256": "521314d12df929d3b34addc375bbc7c020c27f66ef9a91c9cad9492a2df6c782",
+      "public_sha256": "521314d12df929d3b34addc375bbc7c020c27f66ef9a91c9cad9492a2df6c782",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_32_clusters.csv",
+      "public_file": "aggregates/repeatability/case_32_clusters.csv",
+      "source_sha256": "2da3e8b0fc2f0968f6e66b8e5289f14ba57b1c736a84dcbf5cd9f1de9c1116ce",
+      "public_sha256": "2da3e8b0fc2f0968f6e66b8e5289f14ba57b1c736a84dcbf5cd9f1de9c1116ce",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_33_clusters.csv",
+      "public_file": "aggregates/repeatability/case_33_clusters.csv",
+      "source_sha256": "f1ed16b05ab4763472cd3ac126b2a35b849b143a90fcea553b0d8decd4da1aa9",
+      "public_sha256": "f1ed16b05ab4763472cd3ac126b2a35b849b143a90fcea553b0d8decd4da1aa9",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_34_clusters.csv",
+      "public_file": "aggregates/repeatability/case_34_clusters.csv",
+      "source_sha256": "167cf13dd972bc7356c2d4573f0d9c0fd78bb6f2b12fa54a670f6be51043c085",
+      "public_sha256": "167cf13dd972bc7356c2d4573f0d9c0fd78bb6f2b12fa54a670f6be51043c085",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_35_clusters.csv",
+      "public_file": "aggregates/repeatability/case_35_clusters.csv",
+      "source_sha256": "39721e98221c3f8a10afff93a5187f8695b0d9954781860e9de550da2ba6f000",
+      "public_sha256": "39721e98221c3f8a10afff93a5187f8695b0d9954781860e9de550da2ba6f000",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_36_clusters.csv",
+      "public_file": "aggregates/repeatability/case_36_clusters.csv",
+      "source_sha256": "067d0df9a63952d975f1643447a25b3910ff722c62cd8db92c82cc49b68be048",
+      "public_sha256": "067d0df9a63952d975f1643447a25b3910ff722c62cd8db92c82cc49b68be048",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_37_clusters.csv",
+      "public_file": "aggregates/repeatability/case_37_clusters.csv",
+      "source_sha256": "2daa62268c751d305250667454811ccca8b23f63019e0c7cb35e1438640111f0",
+      "public_sha256": "2daa62268c751d305250667454811ccca8b23f63019e0c7cb35e1438640111f0",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_38_clusters.csv",
+      "public_file": "aggregates/repeatability/case_38_clusters.csv",
+      "source_sha256": "030a0baa092e770e295fbee99bff3f118fb96bd8a95aaaca06a1e9b0d343decd",
+      "public_sha256": "030a0baa092e770e295fbee99bff3f118fb96bd8a95aaaca06a1e9b0d343decd",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_39_clusters.csv",
+      "public_file": "aggregates/repeatability/case_39_clusters.csv",
+      "source_sha256": "088c432c14d2c5d379b3e494d15463db56c50b689e834d3afef261fd366b278f",
+      "public_sha256": "088c432c14d2c5d379b3e494d15463db56c50b689e834d3afef261fd366b278f",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_40_clusters.csv",
+      "public_file": "aggregates/repeatability/case_40_clusters.csv",
+      "source_sha256": "af97988b67c7259a7bd615f8b12cfc62ae8bb4203e29d93a7988161798e174fa",
+      "public_sha256": "af97988b67c7259a7bd615f8b12cfc62ae8bb4203e29d93a7988161798e174fa",
+      "transformation": "none"
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "simulation/case_41_clusters.csv",
+      "public_file": "aggregates/repeatability/case_41_clusters.csv",
+      "source_sha256": "28ba7f58499d4df215f984c6942340e3415729ab62eb52888acde9a8eda5bb00",
+      "public_sha256": "28ba7f58499d4df215f984c6942340e3415729ab62eb52888acde9a8eda5bb00",
+      "transformation": "none"
+    },
+    {
+      "source_run": "reference_composition_regions_20261025_v1",
+      "source_file": "tables/composition_summary.csv",
+      "public_file": "aggregates/reference_composition_summary.csv",
+      "source_sha256": "4b4d327e003db836acedb7f8f1fea4cca08bb19237a2fe1d589575e876a61cd6",
+      "public_sha256": "4b4d327e003db836acedb7f8f1fea4cca08bb19237a2fe1d589575e876a61cd6",
+      "transformation": "none"
+    },
+    {
+      "source_run": "regional_figures_20261102_v1",
+      "source_file": "code/vendor/core_snapshot.py",
+      "public_file": "source/core.py",
+      "source_sha256": "366979150217c8a018150e482e8411b020b31191802c5dfbcb9dc4e67406dc60",
+      "public_sha256": "dd66c6ec60ccb45c06858b3c2e568dfa39276582ecb479fcd2097114f75a04e7",
+      "transformation": "Exact named function bodies retained; private orchestration removed and imports adapted",
+      "functions": [
+        "grid_for",
+        "smooth",
+        "reconstruct",
+        "mean_reference",
+        "expand",
+        "regions",
+        "region_mask",
+        "interval_overlap",
+        "assess",
+        "numerical_checks"
+      ]
+    },
+    {
+      "source_run": "reference_regions_20261025_v1",
+      "source_file": "simulation/evaluate_snapshot.py",
+      "public_file": "source/regional_generator.py",
+      "source_sha256": "f63f62cb0d6a5632bdd14952ccd937f41af864bc646c63dbf38dc52974a20e1f",
+      "public_sha256": "e63667f3a949c70100245bf5b85bfc918d502ce40a7920b40051c130cf666086",
+      "transformation": "Exact named function bodies retained; private orchestration removed and imports adapted",
+      "functions": [
+        "baseline",
+        "bump",
+        "feature",
+        "simulate_one",
+        "summaries"
+      ]
+    },
+    {
+      "source_run": "bin_stability_20261025_v1",
+      "source_file": "code/bin_stability_engine.py",
+      "public_file": "source/bin_stability_engine.py",
+      "source_sha256": "46addd3cf5f93c58ce79851769b1ef8be2cdcf4c306f9a23c55e33f558ec0c2f",
+      "public_sha256": "46addd3cf5f93c58ce79851769b1ef8be2cdcf4c306f9a23c55e33f558ec0c2f",
+      "transformation": "none"
+    },
+    {
+      "source_run": "regional_figures_20261102_v1",
+      "source_file": "code/calculate_objects.py",
+      "public_file": "source/own_support.py",
+      "source_sha256": "d79678fc3d695a6e9cc657c5cb5639cd5cc251e779d1277861ba6ac89e5dc490",
+      "public_sha256": "a71beef2ad9ee1c0bee11a16114514e1116acc8f05cbde83cae243d6cf72fd1f",
+      "transformation": "Own-support metric block retained with explicit function inputs; orchestration omitted"
+    }
+  ]
+}

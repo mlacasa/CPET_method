@@ -1,0 +1,43 @@
+
+test_boundaries_are_not_extrapolated (test_core.RepresentationTests.test_boundaries_are_not_extrapolated) ... ok
+test_pairwise_rms_uses_only_joint_support (test_core.RepresentationTests.test_pairwise_rms_uses_only_joint_support) ... ok
+test_decimal_ramp_endpoint_and_bin_median (test_decimal_grids.DecimalGridTests.test_decimal_ramp_endpoint_and_bin_median) ... ok
+test_outside_decimal_domain_cannot_round_into_endpoint (test_decimal_grids.DecimalGridTests.test_outside_decimal_domain_cannot_round_into_endpoint) ... ok
+test_reported_decimal_endpoint_keeps_all_four_bins (test_decimal_grids.DecimalGridTests.test_reported_decimal_endpoint_keeps_all_four_bins) ... ok
+test_two_valid_bins_including_decimal_endpoint_are_sufficient (test_decimal_grids.DecimalGridTests.test_two_valid_bins_including_decimal_endpoint_are_sufficient) ... ok
+test_all_missing_channel_is_unavailable (test_method_contract.MethodContractTests.test_all_missing_channel_is_unavailable) ... ok
+test_anchor_is_strictly_post_peak_without_fallback (test_method_contract.MethodContractTests.test_anchor_is_strictly_post_peak_without_fallback) ... ok
+test_default_pair_support_thresholds_and_known_offset (test_method_contract.MethodContractTests.test_default_pair_support_thresholds_and_known_offset) ... ok
+test_duplicate_and_nonfinite_structure_are_not_silently_deleted (test_method_contract.MethodContractTests.test_duplicate_and_nonfinite_structure_are_not_silently_deleted) ... ok
+test_empty_pair_cannot_be_made_eligible_by_zero_minimum (test_method_contract.MethodContractTests.test_empty_pair_cannot_be_made_eligible_by_zero_minimum) ... ok
+test_explicit_protocol_anchor_and_explicit_absence (test_method_contract.MethodContractTests.test_explicit_protocol_anchor_and_explicit_absence) ... ok
+test_input_not_modified_and_rows_sorted (test_method_contract.MethodContractTests.test_input_not_modified_and_rows_sorted) ... ok
+test_invalid_grids_markers_and_windows_are_rejected (test_method_contract.MethodContractTests.test_invalid_grids_markers_and_windows_are_rejected) ... ok
+test_linear_truth_on_internal_grid (test_method_contract.MethodContractTests.test_linear_truth_on_internal_grid) ... ok
+test_mean_is_confined_to_phase_before_windowing (test_method_contract.MethodContractTests.test_mean_is_confined_to_phase_before_windowing) ... ok
+test_median_per_bin_remains_distinct (test_method_contract.MethodContractTests.test_median_per_bin_remains_distinct) ... ok
+test_missing_centre_is_restored_then_internal_bin_is_interpolated (test_method_contract.MethodContractTests.test_missing_centre_is_restored_then_internal_bin_is_interpolated) ... ok
+test_missing_phase_does_not_erase_other_records_recovery (test_method_contract.MethodContractTests.test_missing_phase_does_not_erase_other_records_recovery) ... ok
+test_one_occupied_bin_is_unavailable (test_method_contract.MethodContractTests.test_one_occupied_bin_is_unavailable) ... ok
+test_original_units_are_retained (test_method_contract.MethodContractTests.test_original_units_are_retained) ... ok
+test_rounding_ties_to_even_and_native_domain_exclusion (test_method_contract.MethodContractTests.test_rounding_ties_to_even_and_native_domain_exclusion) ... ok
+test_single_arithmetic_mean_pass_with_truncated_edges (test_method_contract.MethodContractTests.test_single_arithmetic_mean_pass_with_truncated_edges) ... ok
+test_workload_downsteps_use_cumulative_envelope (test_method_contract.MethodContractTests.test_workload_downsteps_use_cumulative_envelope) ... ok
+test_decimal_attained_peak (test_native_endpoints.NativeEndpointTests.test_decimal_attained_peak) ... ok
+test_decimal_endpoints_are_invariant_to_time_origin (test_native_endpoints.NativeEndpointTests.test_decimal_endpoints_are_invariant_to_time_origin) ... ok
+test_default_horizon_endpoint (test_native_endpoints.NativeEndpointTests.test_default_horizon_endpoint) ... ok
+test_next_float_beyond_peak_is_excluded (test_native_endpoints.NativeEndpointTests.test_next_float_beyond_peak_is_excluded) ... ok
+test_next_float_beyond_recovery_grid_is_excluded (test_native_endpoints.NativeEndpointTests.test_next_float_beyond_recovery_grid_is_excluded) ... ok
+test_exact_crossings_signed_mean_and_extent (test_regional.RegionalTests.test_exact_crossings_signed_mean_and_extent) ... ok
+test_gaps_split_regions_and_censor_edges (test_regional.RegionalTests.test_gaps_split_regions_and_censor_edges) ... ok
+test_invalid_inputs_are_rejected (test_regional.RegionalTests.test_invalid_inputs_are_rejected) ... ok
+test_masked_finite_members_do_not_contribute (test_regional.RegionalTests.test_masked_finite_members_do_not_contribute) ... ok
+test_orientation_and_joint_edge_coverage (test_regional.RegionalTests.test_orientation_and_joint_edge_coverage) ... ok
+test_reference_counts_mask_and_iqr (test_regional.RegionalTests.test_reference_counts_mask_and_iqr) ... ok
+test_reference_is_first_in_comparison (test_regional.RegionalTests.test_reference_is_first_in_comparison) ... ok
+test_tolerance_equality_and_short_features_are_not_regions (test_regional.RegionalTests.test_tolerance_equality_and_short_features_are_not_regions) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.183s
+
+OK

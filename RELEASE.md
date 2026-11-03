@@ -1,29 +1,21 @@
 # Review release status
 
-Version **0.2.1**, tag **v0.2.1**, is the decimal-grid correction and teaching
-release for [mlacasa/CPET_method](https://github.com/mlacasa/CPET_method).
-It follows reviewed commit `4b424221b0d5e47d7d7eb05e8028263a12a8999d` (0.2.0).
-The manuscript and software remain **under peer review**. Code is made publicly
-available now for reviewers and researchers; updates may follow review.
+Version **0.3.0**, tag **v0.3.0**, adds reusable regional comparisons, R2 analysis
+sources and aggregate evidence, and an exact-native-endpoint roundoff correction
+to [mlacasa/CPET_method](https://github.com/mlacasa/CPET_method).
 
-The release preserves the scientific processing decisions in 0.2.0. Its new
-four/eight-minute tutorial and public historical aggregate materials have the
-distinct scopes described in [VERIFICATION](VERIFICATION.md) and the
-[validation index](validation/README.md). Historical evidence is retained with
-its original dates. The restricted clinical concordance was not rerun.
+The manuscript and software remain under peer review. No final publication,
+archival DOI, clinical validation or general superiority claim is implied.
+The reuse license remains pending an explicit author decision. Public repository
+access does not establish an open reuse license.
 
-No approved license decision was found in the local release documents or project
-license files reviewed on 3 October 2026. **Reuse license remains pending**;
-public visibility must not be described as an open reuse license. Final journal
-citation and archival DOI are also pending. Software citation metadata identify
-the review version; report both version and Git commit.
+The release contains the complete repository source, an R2 analysis-source ZIP
+and an R2 aggregate-evidence ZIP. No clinical records, participant-level sampling
+templates or reviewer correspondence are included. See
+[the R2 index](validation/r2/README.md) for reproducibility boundaries and
+[verification](VERIFICATION.md) for checks actually run.
 
-Notebook status: **verificado localmente; ejecución en Colab pendiente**.
-Local execution does not establish successful execution in an actual Colab
-runtime. The notebook installs this identifiable Git tag by default.
-
-The repository shares only software, tests, documentation, synthetic examples
-and selected non-individual validation materials. Clinical workbooks,
-participant-level study data, individual observation templates, reviewer
-correspondence and the private study workspace are excluded. Reproducing the
-full study requires the restricted dependencies described in the validation index.
+Version 0.2.1 and earlier tags remain unchanged. Historical evidence retains its
+original operators and dates. The manuscript's software citation should identify
+the version actually used for each analysis; publishing a new package does not
+retroactively change the software used for archived results.

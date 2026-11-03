@@ -1,0 +1,24 @@
+{
+  "baseline": "v0.2.1",
+  "candidate": "0.3.0",
+  "records": 120,
+  "channels": 17,
+  "scope": "Default-grid old/new regression on restricted harmonised inputs; not a clinical validation or a full historical simulation rerun.",
+  "phases": {
+    "ramp": {
+      "trajectories": 2040,
+      "value_changes": 0,
+      "mask_changes": 0,
+      "changed_trajectories": 0,
+      "max_abs_value_change": 0.0
+    },
+    "recovery": {
+      "trajectories": 2040,
+      "value_changes": 0,
+      "mask_changes": 0,
+      "changed_trajectories": 0,
+      "max_abs_value_change": 0.0
+    }
+  },
+  "regional_operator_synthetic_concordance_cases": 100
+}

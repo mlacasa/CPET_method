@@ -1,0 +1,148 @@
+{
+  "version": "R2-reference-regions-v1",
+  "created_at": "2026-10-25T16:52:37.361413+01:00",
+  "status": "specified_before_comparative_execution_after_prior_project_exploration",
+  "channel": "VCO2",
+  "unit": "mL/min",
+  "reference": {
+    "diagnosis": "CFS",
+    "session": "CPET1",
+    "statistic": "pointwise arithmetic mean",
+    "min_fraction": 0.8,
+    "reference_is_healthy_norm": false
+  },
+  "evaluated": {
+    "diagnosis": "LC",
+    "session": "CPET1",
+    "all_eligible": true
+  },
+  "phases": {
+    "ramp": {
+      "upper": 100.0,
+      "step": 1.0,
+      "min_region_length": 5.0
+    },
+    "recovery": {
+      "upper": 180.0,
+      "step": 5.0,
+      "min_region_length": 10.0
+    }
+  },
+  "scale": {
+    "ramp": 878.4999999999998,
+    "recovery": 923.0999999999999
+  },
+  "threshold_fraction": 0.05,
+  "threshold_sensitivity": [
+    0.025,
+    0.05,
+    0.1
+  ],
+  "min_length_multipliers": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "threshold_interpretation": "Analytical resolution convention; not clinical importance or significance",
+  "methods": [
+    "JMBE",
+    "Direct-linear"
+  ],
+  "baseline": "Direct linear interpolation after the same centred mean5 and negative-value QC; median exact repeated coordinates; no grid-centre rounding or bin median; no extrapolation",
+  "support": "Primary comparative errors use common supported edges; each method own coverage and full latent truth reported separately",
+  "reference_composition": "Truth uses every latent reference member; missing contributors may distort reconstructed reference; fixed-contributor sensitivity in real data",
+  "seed": 20261025,
+  "pilot_replicates": 12,
+  "final_replicates": 625,
+  "precision": "Worst-case MCSE of a binary probability <=0.02 at n=625; actual continuous-metric MCSE and paired contrasts reported. Pilot streams distinct.",
+  "synthetic_reference_n": 30,
+  "synthetic_individual_n": 1,
+  "scenarios": [
+    {
+      "name": "null_noise",
+      "feature": "null",
+      "noise": 0.05
+    },
+    {
+      "name": "localized_clean",
+      "feature": "localized",
+      "noise": 0.0
+    },
+    {
+      "name": "localized_noise",
+      "feature": "localized",
+      "noise": 0.05
+    },
+    {
+      "name": "sustained_noise",
+      "feature": "sustained",
+      "noise": 0.05
+    },
+    {
+      "name": "sign_reversal",
+      "feature": "reversal",
+      "noise": 0.05
+    },
+    {
+      "name": "brief_feature",
+      "feature": "brief",
+      "noise": 0.05
+    },
+    {
+      "name": "internal_gap",
+      "feature": "localized",
+      "noise": 0.05,
+      "gap": true
+    },
+    {
+      "name": "high_noise",
+      "feature": "localized",
+      "noise": 0.15
+    },
+    {
+      "name": "valid_high_values",
+      "feature": "high",
+      "noise": 0.05
+    },
+    {
+      "name": "negative_artifacts",
+      "feature": "localized",
+      "noise": 0.05,
+      "negative_artifacts": true
+    },
+    {
+      "name": "positive_artifacts",
+      "feature": "localized",
+      "noise": 0.05,
+      "positive_artifacts": true
+    },
+    {
+      "name": "anchor_event_mismatch",
+      "feature": "null",
+      "noise": 0.05,
+      "anchor_delay": true
+    },
+    {
+      "name": "recovery_tau_change",
+      "feature": "tau",
+      "noise": 0.05
+    }
+  ],
+  "truth": "Stylised VCO2 rising ramp and exponential recovery functions with between-reference level/amplitude variation; known individual regional differences. Motivated mathematical models, not fitted or validated physiological truth.",
+  "primary_metrics": [
+    "rmse_scaled",
+    "false_fraction",
+    "recovered_fraction"
+  ],
+  "secondary_metrics": [
+    "boundary_error",
+    "amplitude_error_scaled",
+    "coverage",
+    "missed_regions"
+  ],
+  "region_evaluation": "Exact affine threshold crossings; minimum physical extent; no bridging missing edges; same-sign positive-overlap greedy one-to-one matching; boundary errors conditional on matching and noncensoring; report misses and denominators",
+  "fine_grid_factor": 10,
+  "example_rule": "Lexicographically first LC identifier with >=80% common supported length in both phases under both methods; no selection on differences or performance",
+  "synthetic_example_rule": "replicate 0 of localized_noise and brief_feature",
+  "no_clinical_inference": true
+}

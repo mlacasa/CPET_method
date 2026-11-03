@@ -1,0 +1,36 @@
+{
+  "own_support_replicates": 15000,
+  "own_support_summary_rows": 672,
+  "common_support_replicates": 31250,
+  "common_support_summary_rows": 750,
+  "summary_comparison": "passed; atol=rtol=2e-9",
+  "synthetic_clusters_replayed": [
+    {
+      "case": 0,
+      "unit": 0
+    },
+    {
+      "case": 11,
+      "unit": 0
+    },
+    {
+      "case": 17,
+      "unit": 0
+    },
+    {
+      "case": 22,
+      "unit": 0
+    },
+    {
+      "case": 41,
+      "unit": 0
+    }
+  ],
+  "synthetic_engine_checks": [
+    "fast_group_medians_match_original_operator_60_cases",
+    "perfect_identification_and_repeatability",
+    "stable_empty_selection_not_success",
+    "stable_wrong_sign_not_correct_repeatability",
+    "null_control_not_scored_as_pattern_recovery"
+  ]
+}

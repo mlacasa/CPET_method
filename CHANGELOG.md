@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.3.0 - 2026-11-03
+
+- Add cohort-reference construction and signed regional comparisons with explicit
+  contributor counts, finite-edge support, affine boundaries, magnitude and censoring.
+- Add a self-contained synthetic paired/reference example with CSV, JSON and PDF/PNG outputs.
+- Preserve exact native endpoint equalities before coordinate-domain filtering.
+  A 100% peak or recorded recovery horizon can otherwise round just above the
+  grid. Actual out-of-domain coordinates remain excluded; no tolerance expands
+  the accepted native domain.
+- Add five endpoint regressions and eight regional contract tests.
+- Publish frozen R2 generators, specifications, aggregate evidence and provenance,
+  with public summary replay and synthetic repeatability replay. Keep original
+  comparative results and restricted-template dependencies explicit.
+- Update documentation, recorded-anchor terminology and the tagged notebook.
+  Earlier software tags and historical result tables remain unchanged.
+
+
 ## 0.2.1 — 2026-10-03
 
 - Assign bins by integer index and use validated grid centres, preventing a

@@ -1,0 +1,7 @@
+Phase,Condition,Boundary MAE,Evaluable datasets / boundaries,Mean-difference MAE (mL/min),Evaluable datasets / regions
+ramp,localized noise,0.88,625 / 1250,9.10,625 / 625
+ramp,brief feature,0.91,624 / 1248,32.39,624 / 624
+ramp,internal gap,0.99,620 / 1240,76.14,620 / 620
+recovery,localized noise,2.42,625 / 1232,16.72,625 / 625
+recovery,brief feature,3.67,624 / 1248,66.82,624 / 624
+recovery,internal gap,3.25,597 / 1174,101.92,597 / 597

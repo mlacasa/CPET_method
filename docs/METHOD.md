@@ -135,3 +135,19 @@ to alternative coordinates, clinical subtypes or validated classifiers. Workload
 normalisation changes the coordinate, not the physiological channel amplitudes.
 The output can support differences, ratios, functional analysis or other
 researcher-chosen analyses; those choices require their own validation.
+
+## Exact native endpoints (0.3.0)
+
+Before filtering transformed coordinates, exact native equalities to grid
+boundaries are mapped to the declared boundary. This prevents roundoff in
+`100 * W / Wpeak` or `time - anchor` from discarding a true endpoint. For example,
+a native time equal to `anchor + horizon` remains at the horizon. Values actually
+beyond that native endpoint remain outside; no proximity tolerance is introduced.
+Internal binning and interpolation rules are unchanged.
+
+## Optional regional layer
+
+Use `build_reference`, `compare_regions` and `find_regions` for a pointwise
+cohort reference or signed regional comparison. These optional downstream
+operations are described in [the regional API](REGIONAL.md). They do not change
+record transformation, default grids or physiological quality-control policy.

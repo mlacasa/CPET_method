@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "phase": "ramp",
+  "seed": 2026102504,
+  "question": "Does workload-bin aggregation improve reproducible identification of true signed regional positions compared with direct interpolation on the same coordinate?",
+  "methods": [
+    "JMBE",
+    "Direct-linear"
+  ],
+  "coordinate": "% attained Wpeak",
+  "grid": [
+    0,
+    100,
+    1
+  ],
+  "assessment_grid": [
+    20,
+    95,
+    1
+  ],
+  "scale": 1000.0,
+  "tolerance": 50.0,
+  "minimum_extent": 5.0,
+  "latent_reference_n": 30,
+  "minimum_reference_contributions": 24,
+  "observations_per_latent_cluster": 12,
+  "pilot_clusters_per_condition": 12,
+  "sampling_unit": "An independent latent cohort plus individual. Twelve repeated noisy observations share that latent truth. Uncertainty and comparisons are calculated across latent clusters, never treating observation pairs as independent.",
+  "pattern_definitions": {
+    "no_change": "zero",
+    "broad": "300 B(x,40,70)",
+    "brief": "300 B(x,50.5,59.5)",
+    "near_tolerance": "60 B(x,40,70)",
+    "nearby_regions": "300 [B(x,42,53)+B(x,56,67)]",
+    "sign_reversal": "300 [B(x,40,55)-B(x,60,75)]"
+  },
+  "bump": "B(x,a,b)=(1-cos(2*pi*(x-a)/(b-a)))/2 inside (a,b), zero outside. All pattern positions receive one latent-cluster shift U(-2.5,2.5) pp, fixed over repeated observations.",
+  "latent_baseline": "1000*(0.3+level+amplitude*(0.6*u+0.4*max(u-0.55,0)/0.45)), u=x/100. Reference levels N(0,.02^2), amplitudes lognormal(-.5*.12^2,.12^2); individual baseline equals analytic reference mean.",
+  "physiology_assumption": "Latent responses depend only on relative workload. Duration/plateau changes do not alter the latent response in this controlled model. Not calibrated or clinically validated; no claims about temporal kinetics during real plateaus.",
+  "profiles": {
+    "same_duration": "All ramps 600 s; nominal sampling 3 s; noise SD=50.",
+    "variable_duration": "Each record duration U(300,900) s on each observation; sampling 3 s; noise SD=50.",
+    "dense_sampling": "Variable duration; nominal sampling 1 s; noise SD=50.",
+    "sparse_sampling": "Variable duration; nominal sampling 6 s; noise SD=50.",
+    "high_noise": "Variable duration; nominal sampling 3 s; noise SD=150.",
+    "internal_gap": "Variable duration; nominal sampling 3 s; noise SD=50; observations in [48,56]%Wpeak unavailable. Existing interpolation bridges this internal gap.",
+    "plateau": "Variable duration; nominal sampling 3 s; noise SD=50. Plateau at 55%Wpeak for U(.05,.2) of each record duration, independently across observations."
+  },
+  "timing": "Monotone 15 to 100%Wpeak; sample intervals have independent jitter U(-.35,.35)*nominal cadence and exact endpoints. Plateau knot times [0,.45,.45+hold,1].",
+  "shared_processing": "Negative QC, native centred mean5, restored missing mask. JMBE rounds to 1 pp grid centres then takes within-bin median; direct only combines exact duplicate coordinates. Both interpolate internally without extrapolation.",
+  "identification": "A key position is a 1-pp grid node inside a retained signed region. Threshold crossings are calculated piecewise-linearly; a bin label denotes its centre, not every point in its nominal width. Truth regions use analytic signal sampled at 0.01 pp. Missing=-9, no selected region=0.",
+  "support": "Paired observation metrics use common method support; report own support and full-domain true-bin recall. Interpolation support is not direct measurement. Fixed-domain analytic endpoints prevent loss of truth by case selection.",
+  "primary": "Correct-bin repeatability: average over true bins of k*(k-1)/(R*(R-1)), where k is the number of observations correctly selecting the true sign. Missing observations count as non-recovery. Stable empty or wrong selections cannot earn success.",
+  "secondary": "Recall; false selection fraction over available bins; signed Jaccard with truth and between repeat selections; empty-pair fraction; boundaries conditional on matched uncensored regions. Both-empty Jaccard is undefined, not perfect.",
+  "magnitude": "Absolute signed-area error per true region, summed and divided by total true-region length and fixed scale. Evaluation uses the SAME analytic true intervals for both procedures, not detected-region boundaries. Also signed area/mean bias and peak bias inside each true interval; magnitude is conditional on full interval support.",
+  "case_list": [
+    {
+      "case": 0,
+      "pattern": "no_change",
+      "profile": "same_duration"
+    },
+    {
+      "case": 1,
+      "pattern": "no_change",
+      "profile": "variable_duration"
+    },
+    {
+      "case": 2,
+      "pattern": "no_change",
+      "profile": "dense_sampling"
+    },
+    {
+      "case": 3,
+      "pattern": "no_change",
+      "profile": "sparse_sampling"
+    },
+    {
+      "case": 4,
+      "pattern": "no_change",
+      "profile": "high_noise"
+    },
+    {
+      "case": 5,
+      "pattern": "no_change",
+      "profile": "internal_gap"
+    },
+    {
+      "case": 6,
+      "pattern": "no_change",
+      "profile": "plateau"
+    },
+    {
+      "case": 7,
+      "pattern": "broad",
+      "profile": "same_duration"
+    },
+    {
+      "case": 8,
+      "pattern": "broad",
+      "profile": "variable_duration"
+    },
+    {
+      "case": 9,
+      "pattern": "broad",
+      "profile": "dense_sampling"
+    },
+    {
+      "case": 10,
+      "pattern": "broad",
+      "profile": "sparse_sampling"
+    },
+    {
+      "case": 11,
+      "pattern": "broad",
+      "profile": "high_noise"
+    },
+    {
+      "case": 12,
+      "pattern": "broad",
+      "profile": "internal_gap"
+    },
+    {
+      "case": 13,
+      "pattern": "broad",
+      "profile": "plateau"
+    },
+    {
+      "case": 14,
+      "pattern": "brief",
+      "profile": "same_duration"
+    },
+    {
+      "case": 15,
+      "pattern": "brief",
+      "profile": "variable_duration"
+    },
+    {
+      "case": 16,
+      "pattern": "brief",
+      "profile": "dense_sampling"
+    },
+    {
+      "case": 17,
+      "pattern": "brief",
+      "profile": "sparse_sampling"
+    },
+    {
+      "case": 18,
+      "pattern": "brief",
+      "profile": "high_noise"
+    },
+    {
+      "case": 19,
+      "pattern": "brief",
+      "profile": "internal_gap"
+    },
+    {
+      "case": 20,
+      "pattern": "brief",
+      "profile": "plateau"
+    },
+    {
+      "case": 21,
+      "pattern": "near_tolerance",
+      "profile": "same_duration"
+    },
+    {
+      "case": 22,
+      "pattern": "near_tolerance",
+      "profile": "variable_duration"
+    },
+    {
+      "case": 23,
+      "pattern": "near_tolerance",
+      "profile": "dense_sampling"
+    },
+    {
+      "case": 24,
+      "pattern": "near_tolerance",
+      "profile": "sparse_sampling"
+    },
+    {
+      "case": 25,
+      "pattern": "near_tolerance",
+      "profile": "high_noise"
+    },
+    {
+      "case": 26,
+      "pattern": "near_tolerance",
+      "profile": "internal_gap"
+    },
+    {
+      "case": 27,
+      "pattern": "near_tolerance",
+      "profile": "plateau"
+    },
+    {
+      "case": 28,
+      "pattern": "nearby_regions",
+      "profile": "same_duration"
+    },
+    {
+      "case": 29,
+      "pattern": "nearby_regions",
+      "profile": "variable_duration"
+    },
+    {
+      "case": 30,
+      "pattern": "nearby_regions",
+      "profile": "dense_sampling"
+    },
+    {
+      "case": 31,
+      "pattern": "nearby_regions",
+      "profile": "sparse_sampling"
+    },
+    {
+      "case": 32,
+      "pattern": "nearby_regions",
+      "profile": "high_noise"
+    },
+    {
+      "case": 33,
+      "pattern": "nearby_regions",
+      "profile": "internal_gap"
+    },
+    {
+      "case": 34,
+      "pattern": "nearby_regions",
+      "profile": "plateau"
+    },
+    {
+      "case": 35,
+      "pattern": "sign_reversal",
+      "profile": "same_duration"
+    },
+    {
+      "case": 36,
+      "pattern": "sign_reversal",
+      "profile": "variable_duration"
+    },
+    {
+      "case": 37,
+      "pattern": "sign_reversal",
+      "profile": "dense_sampling"
+    },
+    {
+      "case": 38,
+      "pattern": "sign_reversal",
+      "profile": "sparse_sampling"
+    },
+    {
+      "case": 39,
+      "pattern": "sign_reversal",
+      "profile": "high_noise"
+    },
+    {
+      "case": 40,
+      "pattern": "sign_reversal",
+      "profile": "internal_gap"
+    },
+    {
+      "case": 41,
+      "pattern": "sign_reversal",
+      "profile": "plateau"
+    }
+  ],
+  "pilot_allocation": "Using paired SD of cluster correct-bin repeatability, target ordinary 95% MC half-width <=0.01. Required n=ceil((1.96*SD/.01)^2), maximum across non-null conditions; round up to 16, minimum 48, cap 128. If capped, report unmet precision. No parameter tuning by direction of pilot results. Pilot stage=0 and final stage=1 independent.",
+  "gate": {
+    "repeatability_minimum_gain": 0.02,
+    "recall_maximum_loss": 0.01,
+    "false_selection_maximum_increase": 0.005,
+    "magnitude_error_maximum_increase": 0.005,
+    "interpretation": "Predeclared engineering margins, not clinical acceptability. A supported scoped benefit requires all four conservative Monte Carlo bounds to satisfy these margins. Null conditions are controls, not benefit candidates."
+  },
+  "uncertainty": "Paired latent-cluster contrasts, normal MC intervals. Also conservative simultaneous normal bounds with Bonferroni across 42 conditions x 4 gated metrics. Twelve repeated observations and their 66 pairs are not independent units. These are conditional simulation statements, not clinical confidence.",
+  "real_bootstrap": {
+    "replicates": 1000,
+    "phase": "ramp",
+    "reference": "30 fixed observed ME/CFS records resampled with replacement; same draws for both methods. At least 24 finite bootstrap draws, not 24 unique people, required per node.",
+    "individuals": "All 30 eligible LC CPET1 records; individual trajectories fixed.",
+    "support": "Original common support intersected with the bootstrap common support. Report per-bin availability and positive/negative selection frequency conditional on availability.",
+    "interpretation": "Reference-cohort resampling only, not measurement repeatability, clinical truth or diagnostic validation.",
+    "example": "Original illustrative individual retained; internal identifier withheld."
+  },
+  "planned_examples": "Final latent unit 0; broad/high_noise, brief/sparse_sampling, near_tolerance/variable_duration and sign_reversal/plateau. Twelve repeats, displayed as illustrative frequencies, not precise individual reliability.",
+  "no_changes_to_originals": true
+}

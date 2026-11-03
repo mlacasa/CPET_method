@@ -1,0 +1,19 @@
+Phase,Tolerance (%),Extent factor,With regions / 30,Regions,Median positive extent,Median negative extent
+ramp,2.5,0.5,30,228,28.0,26.5
+ramp,2.5,1,30,115,25.6,13.8
+ramp,2.5,2,25,51,0.0,11.0
+ramp,5,0.5,30,194,24.2,18.1
+ramp,5,1,30,100,16.6,10.8
+ramp,5,2,18,35,0.0,0.0
+ramp,10,0.5,30,131,8.5,9.3
+ramp,10,1,23,55,0.0,2.7
+ramp,10,2,13,18,0.0,0.0
+recovery,2.5,0.5,30,178,63.7,59.2
+recovery,2.5,1,29,134,48.9,49.2
+recovery,2.5,2,28,70,28.7,33.4
+recovery,5,0.5,29,158,43.5,47.6
+recovery,5,1,29,114,34.4,37.3
+recovery,5,2,25,51,24.0,25.9
+recovery,10,0.5,29,120,22.7,25.0
+recovery,10,1,29,83,16.8,15.9
+recovery,10,2,17,31,0.0,0.0
