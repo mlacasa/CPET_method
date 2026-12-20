@@ -18,7 +18,10 @@ missing. Apply physiological quality-control masks upstream and keep affected
 breath rows, so that the five-position windows retain their intended meaning.
 
 Supply audited ramp onset, peak time and positive peak workload. The library does
-not estimate these markers or impose a physiological QC policy.
+not estimate these markers or impose a physiological QC policy. The ramp uses
+the peak workload attained in each test. You can map a test without demonstrating
+maximal effort or meeting a minimum respiratory exchange ratio (RER). Apply
+effort criteria separately according to the study protocol.
 
 ```python
 import pandas as pd
@@ -103,6 +106,13 @@ With fewer than two occupied bins the entire trajectory, including its
 aggregation; they are not raw measurements. Internal interpolation may bridge
 missing bins, but does not create independent observations. No gap-length limit
 is imposed by the manuscript method.
+
+In the example above, the first ramp observation is at 20 W and the attained
+peak is 100 W. On the default grid, the curve spans 20 through 100 %Wpeak.
+Of the 101 candidate positions, 3 have occupied bins and 78 are interpolated.
+The 20 positions below the first occupied bin remain undefined. Exclude these
+unsupported ends when counting internal gaps. Full-grid coverage still uses
+all 101 positions as its denominator.
 
 To construct a matrix for a channel and phase, stack the `.values` arrays from
 independently processed records, and stack `.defined` in the same record order.

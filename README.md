@@ -7,11 +7,14 @@ uses seconds from its **recorded recovery anchor**. Channel amplitudes retain
 their original units. Availability masks distinguish occupied bins from internal
 interpolation.
 
-**Version 0.3.0; manuscript and software under peer review.** This release adds
-regional comparisons between two tests or an individual and a cohort reference,
-and corrects roundoff that could discard an exact native phase endpoint. Final
-journal citation, archival DOI and reuse license remain pending. Public access
-does not establish an open reuse license. See [release status](RELEASE.md).
+**Minor revision requested** by the *Journal of Medical and Biological
+Engineering* (JMBE) on 16 December 2026. A final decision is pending.
+
+The manuscript uses [v0.3.0](https://github.com/mlacasa/CPET_method/releases/tag/v0.3.0)
+for phase mapping and regional comparisons. This version also corrects a
+rounding issue that could discard an exact native phase endpoint.
+See [manuscript and software status](RELEASE.md) for the version, citation
+and reuse terms.
 
 ## Install and run
 
